@@ -33,7 +33,7 @@ models/distilbert-degel/
 └── tokenizer_config.json
 ```
 
-Pour les recréer : exécuter le notebook `projet_2_dl_imdb.ipynb` du dépôt [deep-learning_imdb-sentiment](https://github.com/jlntmx/deep-learning_imdb-sentiment) (étape C pour préparer les données, puis étapes F9 et F10 pour entraîner et sauvegarder le modèle). L'entraînement a été fait sur GPU (NVIDIA T4, lightning.ai, environ 30 minutes).
+Pour les recréer : exécuter le notebook `projet_2_dl_imdb.ipynb` du dépôt [deep-learning_imdb-sentiment](https://github.com/jlntmx/deep-learning_imdb-sentiment) de A à F6 (préparation des données, tokenisation, DataLoader), puis F9 et F10 (entraînement et sauvegarde du modèle), sur un GPU : environ 30 minutes sur une NVIDIA T4 (lightning.ai). La note en tête du notebook explique pourquoi ne pas faire Run All.
 Données : CSV Kaggle « IMDB Dataset of 50K Movie Reviews », à placer dans `data/raw/imdb/IMDB Dataset.csv` (non inclus non plus).
 
 ## Lancement de l'API
